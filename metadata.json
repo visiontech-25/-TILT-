@@ -1,0 +1,6 @@
+{
+  "name": "Tilt Quest",
+  "description": "Offline cyberpunk neon accelerometer maze game with procedural Canvas visuals, synthesized audio, moving obstacles, and one-way gates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

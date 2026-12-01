@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">Tilt Quest</string>
+    <string name="home_play">PLAY</string>
+    <string name="home_continue_level">CONTINUE · LVL %1$d</string>
+    <string name="home_level_select">LEVEL SELECT</string>
+    <string name="home_settings">SETTINGS</string>
+    <string name="home_stars_earned">%1$d / %2$d</string>
+    <string name="levels_title">SECTOR SELECT</string>
+    <string name="settings_title">SYSTEM CONFIG</string>
+    <string name="pause_title">SYSTEM PAUSED</string>
+    <string name="pause_resume">RESUME</string>
+    <string name="pause_restart">RESTART LEVEL</string>
+    <string name="pause_settings">SETTINGS</string>
+    <string name="pause_exit">LEVEL SELECT</string>
+    <string name="complete_title">SECTOR CLEARED</string>
+    <string name="complete_campaign_title">QUEST COMPLETE</string>
+    <string name="complete_new_record">NEW RECORD</string>
+    <string name="complete_next_level">NEXT LEVEL</string>
+    <string name="complete_replay">REPLAY</string>
+    <string name="gameover_title">SYSTEM FAILURE</string>
+    <string name="gameover_out_of_hearts">Out of Hearts!</string>
+    <string name="gameover_times_up">Time\u2019s Up!</string>
+    <string name="gameover_try_again">TRY AGAIN</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_heart_active">Active life</string>
+    <string name="cd_heart_lost">Lost life</string>
+    <string name="cd_star_earned">Earned star</string>
+    <string name="cd_star_empty">Empty star</string>
+    <string name="cd_locked_level">Locked level</string>
+</resources>
